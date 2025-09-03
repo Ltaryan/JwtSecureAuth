@@ -1,0 +1,182 @@
+2025-09-01 15:25:51 INFO  [background-preinit] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2025-09-01 15:25:51 INFO  [main] c.example.jwtauth.JwtAuthApplication - Starting JwtAuthApplication using Java 24.0.2 with PID 14506 (/Users/IANT/Desktop/Learn java/Jugaad Project/target/classes started by IANT in /Users/IANT/Desktop/Learn java/Jugaad Project)
+2025-09-01 15:25:51 DEBUG [main] c.example.jwtauth.JwtAuthApplication - Running with Spring Boot v3.3.2, Spring v6.1.11
+2025-09-01 15:25:51 INFO  [main] c.example.jwtauth.JwtAuthApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-01 15:25:52 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-01 15:25:52 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-01 15:25:52 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-01 15:25:52 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.26]
+2025-09-01 15:25:52 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-01 15:25:52 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 716 ms
+2025-09-01 15:25:52 DEBUG [main] c.e.j.c.RequestResponseLoggingFilter - Filter 'requestResponseLoggingFilter' configured for use
+2025-09-01 15:25:52 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-01 15:25:52 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-01 15:25:52 INFO  [main] c.example.jwtauth.JwtAuthApplication - Started JwtAuthApplication in 1.579 seconds (process running for 1.762)
+2025-09-01 15:26:06 INFO  [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-01 15:26:06 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-01 15:26:06 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-01 15:26:06 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-01 15:26:06 DEBUG [http-nio-8080-exec-1] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-01 15:26:06 WARN  [http-nio-8080-exec-1] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-01 15:26:06 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=99ms)
+2025-09-01 15:26:13 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-01 15:26:13 DEBUG [http-nio-8080-exec-3] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-01 15:26:13 INFO  [http-nio-8080-exec-3] c.e.jwtauth.service.TokenService - Generated token for user='admin', exp='2025-09-01T10:11:13.726318Z'
+2025-09-01 15:26:13 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=200, duration=53ms)
+2025-09-01 15:26:32 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /auth from IP=0:0:0:0:0:0:0:1
+2025-09-01 15:26:32 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /auth (status=200, duration=50ms)
+2025-09-01 15:26:52 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /GET from IP=0:0:0:0:0:0:0:1
+2025-09-01 15:26:52 ERROR [http-nio-8080-exec-7] c.e.j.e.GlobalExceptionHandler - Unexpected error
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource GET.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at com.example.jwtauth.config.RequestResponseLoggingFilter.doFilterInternal(RequestResponseLoggingFilter.java:30)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:389)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:904)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1447)
+2025-09-01 15:26:52 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /GET (status=500, duration=21ms)
+2025-09-01 15:26:52 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /favicon.ico from IP=0:0:0:0:0:0:0:1
+2025-09-01 15:26:52 ERROR [http-nio-8080-exec-8] c.e.j.e.GlobalExceptionHandler - Unexpected error
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at com.example.jwtauth.config.RequestResponseLoggingFilter.doFilterInternal(RequestResponseLoggingFilter.java:30)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:389)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:904)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1447)
+2025-09-01 15:26:52 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /favicon.ico (status=500, duration=4ms)
+2025-09-01 16:17:04 INFO  [background-preinit] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2025-09-01 16:17:04 INFO  [main] c.example.jwtauth.JwtAuthApplication - Starting JwtAuthApplication using Java 24.0.2 with PID 15143 (/Users/IANT/Desktop/Learn java/Jugaad Project/target/classes started by IANT in /Users/IANT/Desktop/Learn java/Jugaad Project)
+2025-09-01 16:17:04 DEBUG [main] c.example.jwtauth.JwtAuthApplication - Running with Spring Boot v3.3.2, Spring v6.1.11
+2025-09-01 16:17:04 INFO  [main] c.example.jwtauth.JwtAuthApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-01 16:17:05 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-01 16:17:05 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-01 16:17:05 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-01 16:17:05 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.26]
+2025-09-01 16:17:05 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-01 16:17:05 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 713 ms
+2025-09-01 16:17:05 DEBUG [main] c.e.j.c.RequestResponseLoggingFilter - Filter 'requestResponseLoggingFilter' configured for use
+2025-09-01 16:17:05 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-01 16:17:05 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-01 16:17:05 INFO  [main] c.example.jwtauth.JwtAuthApplication - Started JwtAuthApplication in 1.603 seconds (process running for 1.786)
+2025-09-01 16:17:16 INFO  [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-01 16:17:16 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-01 16:17:16 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-01 16:17:16 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-01 16:17:16 DEBUG [http-nio-8080-exec-1] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-01 16:17:16 WARN  [http-nio-8080-exec-1] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-01 16:17:16 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=89ms)
+2025-09-01 16:17:25 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-01 16:17:25 DEBUG [http-nio-8080-exec-3] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-01 16:17:25 INFO  [http-nio-8080-exec-3] c.e.jwtauth.service.TokenService - Generated token for user='admin', exp='2025-09-01T11:02:25.294184Z'
+2025-09-01 16:17:25 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=200, duration=53ms)
+2025-09-01 16:17:35 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /auth from IP=0:0:0:0:0:0:0:1
+2025-09-01 16:17:35 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /auth (status=200, duration=10ms)
+2025-09-01 16:17:43 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /logout from IP=0:0:0:0:0:0:0:1
+2025-09-01 16:17:43 INFO  [http-nio-8080-exec-6] c.e.jwtauth.service.TokenService - Revoked token
+2025-09-01 16:17:43 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /logout (status=200, duration=5ms)
+2025-09-01 16:17:51 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /auth from IP=0:0:0:0:0:0:0:1
+2025-09-01 16:17:51 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /auth (status=401, duration=3ms)
+2025-09-01 16:18:21 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-01 16:18:21 DEBUG [http-nio-8080-exec-8] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-01 16:18:21 WARN  [http-nio-8080-exec-8] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-01 16:18:21 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=5ms)
+2025-09-01 16:18:22 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-01 16:18:22 DEBUG [http-nio-8080-exec-10] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-01 16:18:22 WARN  [http-nio-8080-exec-10] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-01 16:18:22 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=5ms)
+2025-09-01 16:18:22 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-01 16:18:22 DEBUG [http-nio-8080-exec-1] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-01 16:18:22 WARN  [http-nio-8080-exec-1] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-01 16:18:22 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=4ms)
+2025-09-01 16:18:22 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-01 16:18:22 DEBUG [http-nio-8080-exec-3] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-01 16:18:22 WARN  [http-nio-8080-exec-3] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-01 16:18:22 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=4ms)
+2025-09-01 16:18:23 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-01 16:18:23 DEBUG [http-nio-8080-exec-4] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-01 16:18:23 WARN  [http-nio-8080-exec-4] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-01 16:18:23 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=5ms)
+2025-09-01 16:18:23 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-01 16:18:23 ERROR [http-nio-8080-exec-5] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-01 16:18:23 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=5ms)

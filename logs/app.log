@@ -1,0 +1,795 @@
+2025-09-02 10:24:33 INFO  [background-preinit] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2025-09-02 10:24:33 INFO  [main] c.example.jwtauth.JwtAuthApplication - Starting JwtAuthApplication using Java 24.0.2 with PID 24903 (/Users/IANT/Desktop/Learn java/Jugaad Project/target/classes started by IANT in /Users/IANT/Desktop/Learn java/Jugaad Project)
+2025-09-02 10:24:33 DEBUG [main] c.example.jwtauth.JwtAuthApplication - Running with Spring Boot v3.3.2, Spring v6.1.11
+2025-09-02 10:24:33 INFO  [main] c.example.jwtauth.JwtAuthApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-02 10:24:33 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-02 10:24:33 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-02 10:24:33 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-02 10:24:33 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.26]
+2025-09-02 10:24:33 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-02 10:24:33 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 753 ms
+2025-09-02 10:24:33 DEBUG [main] c.e.j.c.RequestResponseLoggingFilter - Filter 'requestResponseLoggingFilter' configured for use
+2025-09-02 10:24:34 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-02 10:24:34 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-02 10:24:34 INFO  [main] c.example.jwtauth.JwtAuthApplication - Started JwtAuthApplication in 1.662 seconds (process running for 1.842)
+2025-09-02 10:24:47 INFO  [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-02 10:24:47 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-02 10:24:47 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-02 10:24:47 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:24:47 DEBUG [http-nio-8080-exec-1] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 10:24:47 WARN  [http-nio-8080-exec-1] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 10:24:47 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=91ms)
+2025-09-02 10:25:15 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:15 DEBUG [http-nio-8080-exec-2] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 10:25:15 WARN  [http-nio-8080-exec-2] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 10:25:15 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=4ms)
+2025-09-02 10:25:15 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:15 DEBUG [http-nio-8080-exec-4] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 10:25:15 WARN  [http-nio-8080-exec-4] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 10:25:15 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=5ms)
+2025-09-02 10:25:15 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:15 DEBUG [http-nio-8080-exec-5] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 10:25:15 WARN  [http-nio-8080-exec-5] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 10:25:15 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=3ms)
+2025-09-02 10:25:15 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:15 DEBUG [http-nio-8080-exec-7] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 10:25:15 WARN  [http-nio-8080-exec-7] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 10:25:15 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=2ms)
+2025-09-02 10:25:15 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:15 DEBUG [http-nio-8080-exec-9] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 10:25:15 WARN  [http-nio-8080-exec-9] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 10:25:15 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=3ms)
+2025-09-02 10:25:15 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:15 ERROR [http-nio-8080-exec-1] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 10:25:15 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=4ms)
+2025-09-02 10:25:15 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:15 ERROR [http-nio-8080-exec-3] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 10:25:15 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=3ms)
+2025-09-02 10:25:15 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:15 ERROR [http-nio-8080-exec-5] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 10:25:15 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=2ms)
+2025-09-02 10:25:16 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:16 ERROR [http-nio-8080-exec-7] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 10:25:16 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=4ms)
+2025-09-02 10:25:16 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:16 ERROR [http-nio-8080-exec-9] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 10:25:16 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=10ms)
+2025-09-02 10:25:16 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:16 ERROR [http-nio-8080-exec-1] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 10:25:16 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=3ms)
+2025-09-02 10:25:16 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:16 ERROR [http-nio-8080-exec-2] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 10:25:16 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=2ms)
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:45 DEBUG [http-nio-8080-exec-3] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 10:25:45 WARN  [http-nio-8080-exec-3] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=7ms)
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:45 DEBUG [http-nio-8080-exec-5] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 10:25:45 WARN  [http-nio-8080-exec-5] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=3ms)
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:45 DEBUG [http-nio-8080-exec-7] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 10:25:45 WARN  [http-nio-8080-exec-7] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=3ms)
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:45 DEBUG [http-nio-8080-exec-9] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 10:25:45 WARN  [http-nio-8080-exec-9] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=1ms)
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:45 DEBUG [http-nio-8080-exec-1] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 10:25:45 WARN  [http-nio-8080-exec-1] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=2ms)
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:45 ERROR [http-nio-8080-exec-3] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=2ms)
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:45 ERROR [http-nio-8080-exec-5] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=2ms)
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:45 ERROR [http-nio-8080-exec-7] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=2ms)
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:45 ERROR [http-nio-8080-exec-9] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=1ms)
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:45 ERROR [http-nio-8080-exec-1] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=2ms)
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:45 ERROR [http-nio-8080-exec-3] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=2ms)
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:45 ERROR [http-nio-8080-exec-5] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=2ms)
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:45 ERROR [http-nio-8080-exec-7] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=2ms)
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:45 ERROR [http-nio-8080-exec-8] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=1ms)
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:45 ERROR [http-nio-8080-exec-9] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=2ms)
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:45 ERROR [http-nio-8080-exec-10] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=2ms)
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:45 ERROR [http-nio-8080-exec-1] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=2ms)
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:45 ERROR [http-nio-8080-exec-2] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=2ms)
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:45 ERROR [http-nio-8080-exec-3] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=2ms)
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:25:45 ERROR [http-nio-8080-exec-4] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 10:25:45 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=2ms)
+2025-09-02 10:28:11 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /POST from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:28:11 ERROR [http-nio-8080-exec-5] c.e.j.e.GlobalExceptionHandler - Unexpected error
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource POST.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at com.example.jwtauth.config.RequestResponseLoggingFilter.doFilterInternal(RequestResponseLoggingFilter.java:30)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:389)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:904)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1447)
+2025-09-02 10:28:11 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /POST (status=500, duration=17ms)
+2025-09-02 10:28:11 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /favicon.ico from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:28:11 ERROR [http-nio-8080-exec-6] c.e.j.e.GlobalExceptionHandler - Unexpected error
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at com.example.jwtauth.config.RequestResponseLoggingFilter.doFilterInternal(RequestResponseLoggingFilter.java:30)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:389)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:904)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1447)
+2025-09-02 10:28:11 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /favicon.ico (status=500, duration=6ms)
+2025-09-02 10:29:25 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:29:25 DEBUG [http-nio-8080-exec-7] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 10:29:25 WARN  [http-nio-8080-exec-7] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 10:29:25 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=5ms)
+2025-09-02 10:29:31 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:29:31 DEBUG [http-nio-8080-exec-8] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 10:29:31 WARN  [http-nio-8080-exec-8] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 10:29:31 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=4ms)
+2025-09-02 10:29:31 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:29:31 DEBUG [http-nio-8080-exec-9] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 10:29:31 WARN  [http-nio-8080-exec-9] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 10:29:31 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=4ms)
+2025-09-02 10:29:32 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:29:32 DEBUG [http-nio-8080-exec-1] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 10:29:32 WARN  [http-nio-8080-exec-1] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 10:29:32 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=4ms)
+2025-09-02 10:29:34 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:29:34 DEBUG [http-nio-8080-exec-2] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 10:29:34 WARN  [http-nio-8080-exec-2] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 10:29:34 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=4ms)
+2025-09-02 10:29:34 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:29:34 DEBUG [http-nio-8080-exec-4] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 10:29:34 WARN  [http-nio-8080-exec-4] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 10:29:34 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=2ms)
+2025-09-02 10:29:34 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:29:34 DEBUG [http-nio-8080-exec-6] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 10:29:34 WARN  [http-nio-8080-exec-6] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 10:29:34 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=4ms)
+2025-09-02 10:29:35 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:29:35 DEBUG [http-nio-8080-exec-7] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 10:29:35 WARN  [http-nio-8080-exec-7] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 10:29:35 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=2ms)
+2025-09-02 10:29:40 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:29:40 DEBUG [http-nio-8080-exec-8] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 10:29:40 WARN  [http-nio-8080-exec-8] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 10:29:40 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=5ms)
+2025-09-02 10:29:40 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:29:40 ERROR [http-nio-8080-exec-9] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 10:29:40 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=2ms)
+2025-09-02 10:29:40 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:29:40 ERROR [http-nio-8080-exec-10] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 10:29:40 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=1ms)
+2025-09-02 10:29:40 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:29:40 ERROR [http-nio-8080-exec-2] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 10:29:40 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=2ms)
+2025-09-02 10:29:40 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:29:40 ERROR [http-nio-8080-exec-4] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 10:29:40 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=2ms)
+2025-09-02 10:29:56 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:29:56 DEBUG [http-nio-8080-exec-6] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 10:29:56 WARN  [http-nio-8080-exec-6] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 10:29:56 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=4ms)
+2025-09-02 10:29:56 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:29:56 DEBUG [http-nio-8080-exec-8] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 10:29:56 WARN  [http-nio-8080-exec-8] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 10:29:56 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=4ms)
+2025-09-02 10:29:56 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:29:56 DEBUG [http-nio-8080-exec-9] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 10:29:56 WARN  [http-nio-8080-exec-9] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 10:29:56 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=2ms)
+2025-09-02 10:29:56 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:29:56 DEBUG [http-nio-8080-exec-1] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 10:29:56 WARN  [http-nio-8080-exec-1] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 10:29:56 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=3ms)
+2025-09-02 10:29:56 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:29:56 DEBUG [http-nio-8080-exec-3] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 10:29:56 WARN  [http-nio-8080-exec-3] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 10:29:56 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=1ms)
+2025-09-02 10:29:56 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:29:56 ERROR [http-nio-8080-exec-5] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 10:29:56 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=2ms)
+2025-09-02 10:29:56 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=0:0:0:0:0:0:0:1
+2025-09-02 10:29:56 ERROR [http-nio-8080-exec-7] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 10:29:56 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=1ms)
+2025-09-02 11:10:55 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 11:10:55 DEBUG [http-nio-8080-exec-8] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 11:10:55 INFO  [http-nio-8080-exec-8] c.e.jwtauth.service.TokenService - Generated token for user='admin', exp='2025-09-02T05:55:55.853595Z'
+2025-09-02 11:10:55 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=200, duration=59ms)
+2025-09-02 11:18:02 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /auth from IP=127.0.0.1
+2025-09-02 11:18:02 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /auth (status=200, duration=14ms)
+2025-09-02 11:18:04 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /auth from IP=127.0.0.1
+2025-09-02 11:18:04 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /auth (status=200, duration=3ms)
+2025-09-02 11:18:05 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /auth from IP=127.0.0.1
+2025-09-02 11:18:05 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /auth (status=200, duration=5ms)
+2025-09-02 11:18:06 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /auth from IP=127.0.0.1
+2025-09-02 11:18:06 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /auth (status=200, duration=5ms)
+2025-09-02 11:18:08 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 11:18:08 DEBUG [http-nio-8080-exec-4] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 11:18:08 INFO  [http-nio-8080-exec-4] c.e.jwtauth.service.TokenService - Generated token for user='admin', exp='2025-09-02T06:03:08.797689Z'
+2025-09-02 11:18:08 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=200, duration=8ms)
+2025-09-02 11:18:16 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /logout from IP=127.0.0.1
+2025-09-02 11:18:16 INFO  [http-nio-8080-exec-5] c.e.jwtauth.service.TokenService - Revoked token
+2025-09-02 11:18:16 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /logout (status=200, duration=6ms)
+2025-09-02 11:18:20 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /auth from IP=127.0.0.1
+2025-09-02 11:18:20 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /auth (status=401, duration=2ms)
+2025-09-02 11:23:33 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 11:23:33 DEBUG [http-nio-8080-exec-8] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 11:23:33 INFO  [http-nio-8080-exec-8] c.e.jwtauth.service.TokenService - Generated token for user='admin', exp='2025-09-02T06:08:33.191173Z'
+2025-09-02 11:23:33 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=200, duration=8ms)
+2025-09-02 11:24:16 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 11:24:16 DEBUG [http-nio-8080-exec-9] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 11:24:16 INFO  [http-nio-8080-exec-9] c.e.jwtauth.service.TokenService - Generated token for user='admin', exp='2025-09-02T06:09:16.853508Z'
+2025-09-02 11:24:16 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=200, duration=7ms)
+2025-09-02 12:13:26 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:13:26 DEBUG [http-nio-8080-exec-1] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:13:26 INFO  [http-nio-8080-exec-1] c.e.jwtauth.service.TokenService - Generated token for user='admin', exp='2025-09-02T06:58:26.990052Z'
+2025-09-02 12:13:26 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=200, duration=5ms)
+2025-09-02 12:15:59 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:15:59 DEBUG [http-nio-8080-exec-3] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:15:59 INFO  [http-nio-8080-exec-3] c.e.jwtauth.service.TokenService - Generated token for user='admin', exp='2025-09-02T07:00:59.772483Z'
+2025-09-02 12:15:59 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=200, duration=8ms)
+2025-09-02 12:16:31 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:16:31 DEBUG [http-nio-8080-exec-4] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:16:31 INFO  [http-nio-8080-exec-4] c.e.jwtauth.service.TokenService - Generated token for user='admin', exp='2025-09-02T07:01:31.975549Z'
+2025-09-02 12:16:31 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=200, duration=7ms)
+2025-09-02 12:17:49 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /auth from IP=127.0.0.1
+2025-09-02 12:17:49 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /auth (status=200, duration=6ms)
+2025-09-02 12:17:52 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /logout from IP=127.0.0.1
+2025-09-02 12:17:52 INFO  [http-nio-8080-exec-7] c.e.jwtauth.service.TokenService - Revoked token
+2025-09-02 12:17:52 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /logout (status=200, duration=3ms)
+2025-09-02 12:17:58 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:17:58 DEBUG [http-nio-8080-exec-8] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:17:59 INFO  [http-nio-8080-exec-8] c.e.jwtauth.service.TokenService - Generated token for user='admin', exp='2025-09-02T07:02:58.999830Z'
+2025-09-02 12:17:59 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=200, duration=7ms)
+2025-09-02 12:18:01 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /auth from IP=127.0.0.1
+2025-09-02 12:18:01 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /auth (status=200, duration=5ms)
+2025-09-02 12:18:03 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /logout from IP=127.0.0.1
+2025-09-02 12:18:03 INFO  [http-nio-8080-exec-10] c.e.jwtauth.service.TokenService - Revoked token
+2025-09-02 12:18:03 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /logout (status=200, duration=4ms)
+2025-09-02 12:18:05 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /auth from IP=127.0.0.1
+2025-09-02 12:18:05 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /auth (status=401, duration=3ms)
+2025-09-02 12:18:44 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:18:44 DEBUG [http-nio-8080-exec-2] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:18:44 WARN  [http-nio-8080-exec-2] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 12:18:44 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=3ms)
+2025-09-02 12:18:44 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:18:44 DEBUG [http-nio-8080-exec-3] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:18:44 WARN  [http-nio-8080-exec-3] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 12:18:44 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=3ms)
+2025-09-02 12:18:44 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:18:44 DEBUG [http-nio-8080-exec-4] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:18:44 WARN  [http-nio-8080-exec-4] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 12:18:44 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=3ms)
+2025-09-02 12:18:44 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:18:44 DEBUG [http-nio-8080-exec-5] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:18:44 WARN  [http-nio-8080-exec-5] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 12:18:44 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=3ms)
+2025-09-02 12:18:45 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:18:45 DEBUG [http-nio-8080-exec-6] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:18:45 WARN  [http-nio-8080-exec-6] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 12:18:45 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=4ms)
+2025-09-02 12:18:45 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:18:45 ERROR [http-nio-8080-exec-7] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 12:18:45 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=4ms)
+2025-09-02 12:18:45 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:18:45 ERROR [http-nio-8080-exec-8] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 12:18:45 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=5ms)
+2025-09-02 12:18:45 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:18:45 ERROR [http-nio-8080-exec-9] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 12:18:45 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=4ms)
+2025-09-02 12:18:45 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:18:45 ERROR [http-nio-8080-exec-10] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 12:18:45 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=5ms)
+2025-09-02 12:18:46 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:18:46 ERROR [http-nio-8080-exec-1] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 12:18:46 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=5ms)
+2025-09-02 12:18:46 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:18:46 ERROR [http-nio-8080-exec-2] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:18:46 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=4ms)
+2025-09-02 12:18:46 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:18:46 ERROR [http-nio-8080-exec-3] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:18:46 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=4ms)
+2025-09-02 12:18:46 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:18:46 ERROR [http-nio-8080-exec-4] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:18:46 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=3ms)
+2025-09-02 12:18:46 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:18:46 ERROR [http-nio-8080-exec-5] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:18:46 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=3ms)
+2025-09-02 12:18:47 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:18:47 ERROR [http-nio-8080-exec-6] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:18:47 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=3ms)
+2025-09-02 12:18:47 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:18:47 ERROR [http-nio-8080-exec-7] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:18:47 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=2ms)
+2025-09-02 12:18:47 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:18:47 ERROR [http-nio-8080-exec-8] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:18:47 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=2ms)
+2025-09-02 12:18:47 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:18:47 ERROR [http-nio-8080-exec-9] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:18:47 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=4ms)
+2025-09-02 12:18:47 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:18:47 ERROR [http-nio-8080-exec-10] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:18:47 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=3ms)
+2025-09-02 12:18:48 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:18:48 ERROR [http-nio-8080-exec-1] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:18:48 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=4ms)
+2025-09-02 12:18:48 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:18:48 ERROR [http-nio-8080-exec-2] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:18:48 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=3ms)
+2025-09-02 12:18:48 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:18:48 ERROR [http-nio-8080-exec-3] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:18:48 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=4ms)
+2025-09-02 12:18:48 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:18:48 ERROR [http-nio-8080-exec-4] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:18:48 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=4ms)
+2025-09-02 12:19:02 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:19:02 DEBUG [http-nio-8080-exec-5] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:19:02 WARN  [http-nio-8080-exec-5] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 12:19:02 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=4ms)
+2025-09-02 12:19:08 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:19:08 DEBUG [http-nio-8080-exec-6] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:19:08 INFO  [http-nio-8080-exec-6] c.e.jwtauth.service.TokenService - Generated token for user='admin', exp='2025-09-02T07:04:08.003728Z'
+2025-09-02 12:19:08 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=200, duration=6ms)
+2025-09-02 12:19:10 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /auth from IP=127.0.0.1
+2025-09-02 12:19:10 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /auth (status=200, duration=4ms)
+2025-09-02 12:19:13 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /logout from IP=127.0.0.1
+2025-09-02 12:19:13 INFO  [http-nio-8080-exec-8] c.e.jwtauth.service.TokenService - Revoked token
+2025-09-02 12:19:13 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /logout (status=200, duration=1ms)
+2025-09-02 12:19:16 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /auth from IP=127.0.0.1
+2025-09-02 12:19:16 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /auth (status=401, duration=2ms)
+2025-09-02 12:20:30 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:20:30 DEBUG [http-nio-8080-exec-1] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:20:30 INFO  [http-nio-8080-exec-1] c.e.jwtauth.service.TokenService - Generated token for user='admin', exp='2025-09-02T07:05:30.201858Z'
+2025-09-02 12:20:30 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=200, duration=6ms)
+2025-09-02 12:20:37 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /auth from IP=127.0.0.1
+2025-09-02 12:20:37 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /auth (status=200, duration=2ms)
+2025-09-02 12:20:42 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /logout from IP=127.0.0.1
+2025-09-02 12:20:42 INFO  [http-nio-8080-exec-3] c.e.jwtauth.service.TokenService - Revoked token
+2025-09-02 12:20:42 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /logout (status=200, duration=3ms)
+2025-09-02 12:20:45 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /auth from IP=127.0.0.1
+2025-09-02 12:20:45 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /auth (status=401, duration=2ms)
+2025-09-02 12:20:51 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:20:51 DEBUG [http-nio-8080-exec-5] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:20:51 WARN  [http-nio-8080-exec-5] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 12:20:51 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=2ms)
+2025-09-02 12:21:01 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:01 DEBUG [http-nio-8080-exec-6] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:21:01 WARN  [http-nio-8080-exec-6] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 12:21:01 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=4ms)
+2025-09-02 12:21:04 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:04 DEBUG [http-nio-8080-exec-7] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:21:04 WARN  [http-nio-8080-exec-7] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 12:21:04 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=2ms)
+2025-09-02 12:21:12 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:12 DEBUG [http-nio-8080-exec-8] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:21:12 WARN  [http-nio-8080-exec-8] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 12:21:12 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=3ms)
+2025-09-02 12:21:12 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:12 DEBUG [http-nio-8080-exec-9] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:21:12 WARN  [http-nio-8080-exec-9] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 12:21:12 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=3ms)
+2025-09-02 12:21:13 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:13 DEBUG [http-nio-8080-exec-10] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:21:13 WARN  [http-nio-8080-exec-10] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 12:21:13 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=3ms)
+2025-09-02 12:21:13 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:13 DEBUG [http-nio-8080-exec-1] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:21:13 WARN  [http-nio-8080-exec-1] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 12:21:13 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=4ms)
+2025-09-02 12:21:13 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:13 DEBUG [http-nio-8080-exec-2] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:21:13 WARN  [http-nio-8080-exec-2] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 12:21:13 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=3ms)
+2025-09-02 12:21:13 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:13 ERROR [http-nio-8080-exec-3] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 12:21:13 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=3ms)
+2025-09-02 12:21:13 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:13 ERROR [http-nio-8080-exec-4] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 12:21:13 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=3ms)
+2025-09-02 12:21:14 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:14 ERROR [http-nio-8080-exec-5] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 12:21:14 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=4ms)
+2025-09-02 12:21:14 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:14 ERROR [http-nio-8080-exec-6] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 12:21:14 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=3ms)
+2025-09-02 12:21:14 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:14 ERROR [http-nio-8080-exec-7] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 12:21:14 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=3ms)
+2025-09-02 12:21:14 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:14 ERROR [http-nio-8080-exec-8] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:21:14 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=2ms)
+2025-09-02 12:21:14 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:14 ERROR [http-nio-8080-exec-9] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:21:14 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=3ms)
+2025-09-02 12:21:15 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:15 ERROR [http-nio-8080-exec-10] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:21:15 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=4ms)
+2025-09-02 12:21:15 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:15 ERROR [http-nio-8080-exec-1] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:21:15 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=3ms)
+2025-09-02 12:21:15 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:15 ERROR [http-nio-8080-exec-2] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:21:15 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=4ms)
+2025-09-02 12:21:15 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:15 ERROR [http-nio-8080-exec-3] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:21:15 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=3ms)
+2025-09-02 12:21:15 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:15 ERROR [http-nio-8080-exec-4] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:21:15 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=5ms)
+2025-09-02 12:21:16 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:16 ERROR [http-nio-8080-exec-5] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:21:16 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=3ms)
+2025-09-02 12:21:16 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:16 ERROR [http-nio-8080-exec-6] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:21:16 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=4ms)
+2025-09-02 12:21:16 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:16 ERROR [http-nio-8080-exec-7] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:21:16 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=5ms)
+2025-09-02 12:21:16 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:16 ERROR [http-nio-8080-exec-8] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:21:16 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=3ms)
+2025-09-02 12:21:16 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:16 ERROR [http-nio-8080-exec-9] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:21:16 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=4ms)
+2025-09-02 12:21:17 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:17 ERROR [http-nio-8080-exec-10] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:21:17 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=4ms)
+2025-09-02 12:21:17 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:17 ERROR [http-nio-8080-exec-1] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:21:17 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=4ms)
+2025-09-02 12:21:17 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:17 ERROR [http-nio-8080-exec-2] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:21:17 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=4ms)
+2025-09-02 12:21:17 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:17 ERROR [http-nio-8080-exec-3] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:21:17 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=3ms)
+2025-09-02 12:21:17 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:17 ERROR [http-nio-8080-exec-4] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:21:17 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=5ms)
+2025-09-02 12:21:18 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:18 ERROR [http-nio-8080-exec-5] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:21:18 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=3ms)
+2025-09-02 12:21:18 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:18 ERROR [http-nio-8080-exec-6] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:21:18 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=5ms)
+2025-09-02 12:21:18 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:18 ERROR [http-nio-8080-exec-7] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:21:18 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=2ms)
+2025-09-02 12:21:18 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:18 ERROR [http-nio-8080-exec-8] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:21:18 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=3ms)
+2025-09-02 12:21:18 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:18 ERROR [http-nio-8080-exec-9] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:21:18 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=2ms)
+2025-09-02 12:21:19 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:19 ERROR [http-nio-8080-exec-10] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:21:19 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=4ms)
+2025-09-02 12:21:19 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:21:19 ERROR [http-nio-8080-exec-1] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:21:19 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=3ms)
+2025-09-02 12:35:30 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /auth from IP=127.0.0.1
+2025-09-02 12:35:30 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /auth (status=401, duration=7ms)
+2025-09-02 12:40:03 INFO  [background-preinit] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2025-09-02 12:40:03 INFO  [main] c.example.jwtauth.JwtAuthApplication - Starting JwtAuthApplication using Java 24.0.2 with PID 28651 (/Users/IANT/Desktop/Learn java/Jugaad Project/target/classes started by IANT in /Users/IANT/Desktop/Learn java/Jugaad Project)
+2025-09-02 12:40:03 DEBUG [main] c.example.jwtauth.JwtAuthApplication - Running with Spring Boot v3.3.2, Spring v6.1.11
+2025-09-02 12:40:03 INFO  [main] c.example.jwtauth.JwtAuthApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-02 12:40:04 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-02 12:40:04 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-02 12:40:04 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-02 12:40:04 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.26]
+2025-09-02 12:40:04 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-02 12:40:04 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 753 ms
+2025-09-02 12:40:04 DEBUG [main] c.e.j.c.RequestResponseLoggingFilter - Filter 'requestResponseLoggingFilter' configured for use
+2025-09-02 12:40:04 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-02 12:40:04 WARN  [main] o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025-09-02 12:40:04 INFO  [main] o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-09-02 12:40:04 ERROR [main] o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2025-09-02 12:40:45 INFO  [background-preinit] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2025-09-02 12:40:45 INFO  [main] c.example.jwtauth.JwtAuthApplication - Starting JwtAuthApplication using Java 24.0.2 with PID 28710 (/Users/IANT/Desktop/Learn java/Jugaad Project/target/classes started by IANT in /Users/IANT/Desktop/Learn java/Jugaad Project)
+2025-09-02 12:40:45 DEBUG [main] c.example.jwtauth.JwtAuthApplication - Running with Spring Boot v3.3.2, Spring v6.1.11
+2025-09-02 12:40:45 INFO  [main] c.example.jwtauth.JwtAuthApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-02 12:40:46 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-02 12:40:46 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-02 12:40:46 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-02 12:40:46 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.26]
+2025-09-02 12:40:46 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-02 12:40:46 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 694 ms
+2025-09-02 12:40:46 DEBUG [main] c.e.j.c.RequestResponseLoggingFilter - Filter 'requestResponseLoggingFilter' configured for use
+2025-09-02 12:40:47 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-02 12:40:47 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-09-02 12:40:47 INFO  [main] c.example.jwtauth.JwtAuthApplication - Started JwtAuthApplication in 1.549 seconds (process running for 1.718)
+2025-09-02 12:40:52 INFO  [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-02 12:40:52 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-02 12:40:52 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-02 12:40:52 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:40:52 DEBUG [http-nio-8080-exec-1] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:40:52 INFO  [http-nio-8080-exec-1] c.e.jwtauth.service.TokenService - Generated token for user='admin', exp='2025-09-02T07:25:52.621690Z'
+2025-09-02 12:40:52 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=200, duration=128ms)
+2025-09-02 12:42:00 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:42:00 DEBUG [http-nio-8080-exec-2] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:42:00 INFO  [http-nio-8080-exec-2] c.e.jwtauth.service.TokenService - Generated token for user='admin', exp='2025-09-02T07:27:00.126905Z'
+2025-09-02 12:42:00 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=200, duration=10ms)
+2025-09-02 12:42:10 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /auth from IP=127.0.0.1
+2025-09-02 12:42:10 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /auth (status=200, duration=25ms)
+2025-09-02 12:42:48 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /auth from IP=127.0.0.1
+2025-09-02 12:42:48 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /auth (status=200, duration=6ms)
+2025-09-02 12:42:49 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /auth from IP=127.0.0.1
+2025-09-02 12:42:49 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /auth (status=200, duration=3ms)
+2025-09-02 12:42:56 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /auth from IP=127.0.0.1
+2025-09-02 12:42:56 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /auth (status=200, duration=6ms)
+2025-09-02 12:43:01 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /auth from IP=127.0.0.1
+2025-09-02 12:43:01 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /auth (status=401, duration=3ms)
+2025-09-02 12:43:06 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /logout from IP=127.0.0.1
+2025-09-02 12:43:06 INFO  [http-nio-8080-exec-9] c.e.jwtauth.service.TokenService - Revoked token
+2025-09-02 12:43:06 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /logout (status=200, duration=4ms)
+2025-09-02 12:43:15 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /auth from IP=127.0.0.1
+2025-09-02 12:43:15 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /auth (status=401, duration=5ms)
+2025-09-02 12:46:03 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:46:03 DEBUG [http-nio-8080-exec-3] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:46:03 INFO  [http-nio-8080-exec-3] c.e.jwtauth.service.TokenService - Generated token for user='admin', exp='2025-09-02T07:31:03.287547Z'
+2025-09-02 12:46:03 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=200, duration=17ms)
+2025-09-02 12:46:15 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /auth from IP=127.0.0.1
+2025-09-02 12:46:15 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /auth (status=200, duration=9ms)
+2025-09-02 12:46:21 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /logout from IP=127.0.0.1
+2025-09-02 12:46:21 INFO  [http-nio-8080-exec-4] c.e.jwtauth.service.TokenService - Revoked token
+2025-09-02 12:46:21 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /logout (status=200, duration=4ms)
+2025-09-02 12:46:26 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /auth from IP=127.0.0.1
+2025-09-02 12:46:26 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /auth (status=401, duration=3ms)
+2025-09-02 12:47:14 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:14 DEBUG [http-nio-8080-exec-6] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:47:14 WARN  [http-nio-8080-exec-6] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 12:47:14 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=5ms)
+2025-09-02 12:47:14 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:14 DEBUG [http-nio-8080-exec-7] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:47:14 WARN  [http-nio-8080-exec-7] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 12:47:14 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=8ms)
+2025-09-02 12:47:14 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:14 DEBUG [http-nio-8080-exec-8] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:47:14 WARN  [http-nio-8080-exec-8] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 12:47:14 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=5ms)
+2025-09-02 12:47:14 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:14 DEBUG [http-nio-8080-exec-9] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:47:14 WARN  [http-nio-8080-exec-9] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 12:47:14 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=4ms)
+2025-09-02 12:47:14 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:14 DEBUG [http-nio-8080-exec-10] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:47:14 WARN  [http-nio-8080-exec-10] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 12:47:14 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=5ms)
+2025-09-02 12:47:15 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:15 ERROR [http-nio-8080-exec-1] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 12:47:15 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=4ms)
+2025-09-02 12:47:15 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:15 ERROR [http-nio-8080-exec-3] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 12:47:15 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=4ms)
+2025-09-02 12:47:15 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:15 ERROR [http-nio-8080-exec-2] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 12:47:15 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=4ms)
+2025-09-02 12:47:15 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:15 ERROR [http-nio-8080-exec-4] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 12:47:15 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=4ms)
+2025-09-02 12:47:15 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:15 ERROR [http-nio-8080-exec-5] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.ratelimiter.RequestNotPermitted: RateLimiter 'loginRL' does not permit further calls
+2025-09-02 12:47:15 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=429, duration=11ms)
+2025-09-02 12:47:16 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:16 ERROR [http-nio-8080-exec-6] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:47:16 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=4ms)
+2025-09-02 12:47:16 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:16 ERROR [http-nio-8080-exec-7] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:47:16 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=5ms)
+2025-09-02 12:47:16 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:16 ERROR [http-nio-8080-exec-8] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:47:16 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=2ms)
+2025-09-02 12:47:16 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:16 ERROR [http-nio-8080-exec-9] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:47:16 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=3ms)
+2025-09-02 12:47:16 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:16 ERROR [http-nio-8080-exec-10] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:47:16 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=4ms)
+2025-09-02 12:47:17 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:17 ERROR [http-nio-8080-exec-1] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:47:17 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=4ms)
+2025-09-02 12:47:17 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:17 ERROR [http-nio-8080-exec-3] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:47:17 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=5ms)
+2025-09-02 12:47:17 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:17 ERROR [http-nio-8080-exec-2] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:47:17 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=4ms)
+2025-09-02 12:47:17 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:17 ERROR [http-nio-8080-exec-4] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:47:17 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=4ms)
+2025-09-02 12:47:17 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:17 ERROR [http-nio-8080-exec-5] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:47:17 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=4ms)
+2025-09-02 12:47:18 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:18 ERROR [http-nio-8080-exec-6] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:47:18 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=4ms)
+2025-09-02 12:47:18 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:18 ERROR [http-nio-8080-exec-7] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:47:18 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=3ms)
+2025-09-02 12:47:18 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:18 ERROR [http-nio-8080-exec-8] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:47:18 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=5ms)
+2025-09-02 12:47:18 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:18 ERROR [http-nio-8080-exec-9] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:47:18 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=5ms)
+2025-09-02 12:47:18 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:18 ERROR [http-nio-8080-exec-10] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:47:18 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=3ms)
+2025-09-02 12:47:19 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:19 ERROR [http-nio-8080-exec-1] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:47:19 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=4ms)
+2025-09-02 12:47:19 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:19 ERROR [http-nio-8080-exec-3] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:47:19 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=4ms)
+2025-09-02 12:47:19 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:19 ERROR [http-nio-8080-exec-2] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:47:19 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=5ms)
+2025-09-02 12:47:19 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:19 ERROR [http-nio-8080-exec-4] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:47:19 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=4ms)
+2025-09-02 12:47:19 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:19 ERROR [http-nio-8080-exec-5] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:47:19 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=3ms)
+2025-09-02 12:47:20 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:20 ERROR [http-nio-8080-exec-6] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:47:20 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=3ms)
+2025-09-02 12:47:20 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:20 ERROR [http-nio-8080-exec-7] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:47:20 INFO  [http-nio-8080-exec-7] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=4ms)
+2025-09-02 12:47:20 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:20 ERROR [http-nio-8080-exec-8] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:47:20 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=5ms)
+2025-09-02 12:47:20 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:20 ERROR [http-nio-8080-exec-9] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:47:20 INFO  [http-nio-8080-exec-9] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=3ms)
+2025-09-02 12:47:20 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:20 ERROR [http-nio-8080-exec-10] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:47:20 INFO  [http-nio-8080-exec-10] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=3ms)
+2025-09-02 12:47:21 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:47:21 ERROR [http-nio-8080-exec-1] c.e.j.controller.AuthController - loginFallback triggered: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'loginCB' is OPEN and does not permit further calls
+2025-09-02 12:47:21 INFO  [http-nio-8080-exec-1] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=503, duration=3ms)
+2025-09-02 12:50:35 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:50:35 DEBUG [http-nio-8080-exec-3] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:50:35 WARN  [http-nio-8080-exec-3] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 12:50:35 INFO  [http-nio-8080-exec-3] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=4ms)
+2025-09-02 12:50:52 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:50:52 DEBUG [http-nio-8080-exec-2] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:50:52 WARN  [http-nio-8080-exec-2] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 12:50:52 INFO  [http-nio-8080-exec-2] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=5ms)
+2025-09-02 12:51:00 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:51:00 DEBUG [http-nio-8080-exec-4] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:51:00 WARN  [http-nio-8080-exec-4] c.e.j.controller.AuthController - Invalid login for username=admin
+2025-09-02 12:51:00 INFO  [http-nio-8080-exec-4] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=401, duration=4ms)
+2025-09-02 12:51:07 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:51:07 DEBUG [http-nio-8080-exec-5] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:51:07 INFO  [http-nio-8080-exec-5] c.e.jwtauth.service.TokenService - Generated token for user='admin', exp='2025-09-02T07:36:07.192409Z'
+2025-09-02 12:51:07 INFO  [http-nio-8080-exec-5] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=200, duration=5ms)
+2025-09-02 12:51:09 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: GET /auth from IP=127.0.0.1
+2025-09-02 12:51:09 INFO  [http-nio-8080-exec-6] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: GET /auth (status=200, duration=5ms)
+2025-09-02 12:55:14 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ➡️ Incoming Request: POST /login from IP=127.0.0.1
+2025-09-02 12:55:14 DEBUG [http-nio-8080-exec-8] c.e.j.controller.AuthController - Login attempt for username=admin
+2025-09-02 12:55:14 INFO  [http-nio-8080-exec-8] c.e.jwtauth.service.TokenService - Generated token for user='admin', exp='2025-09-02T07:40:14.738614Z'
+2025-09-02 12:55:14 INFO  [http-nio-8080-exec-8] c.e.j.c.RequestResponseLoggingFilter - ⬅️ Response: POST /login (status=200, duration=6ms)

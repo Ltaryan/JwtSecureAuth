@@ -1,0 +1,28 @@
+server:
+  port: 8080
+
+jwt:
+  secret: "change-this-to-a-long-random-Base64-string-AtLeast256Bits"
+  expirationMinutes: 15
+
+resilience4j:
+  ratelimiter:
+    instances:
+      loginRL:
+        limit-for-period: 5          # max 5 login attempts
+        limit-refresh-period: 10s    # per 10 seconds
+        timeout-duration: 0          # fail fast
+  circuitbreaker:
+    instances:
+      loginCB:
+        sliding-window-size: 10
+        failure-rate-threshold: 50   # if 50% of last 10 calls failed
+        wait-duration-in-open-state: 15s
+        permitted-number-of-calls-in-half-open-state: 2
+
+logging:
+  file:
+    name: logs/app.log
+  level:
+    root: INFO
+    com.example: DEBUG
